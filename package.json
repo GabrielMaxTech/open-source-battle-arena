@@ -1,0 +1,16 @@
+{
+  "name": "open-source-battle-arena-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix web start",
+    "build": "npm --prefix web run build",
+    "test": "npm --prefix web test",
+    "test:browser": "npm --prefix web run test:browser",
+    "export:assets": "python3 scripts/export_web_assets.py"
+  },
+  "description": "Open source browser fighting arena with maintainer-approved community characters",
+  "engines": {
+    "node": "22.x"
+  }
+}

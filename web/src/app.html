@@ -1,0 +1,56 @@
+<div class="app-frame">
+  <header class="topbar">
+    <button class="brand" (click)="returnToMenu()" aria-label="Voltar ao menu"><span class="brand-mark">OS</span><span class="brand-name">Open Source<small>BATTLE ARENA</small></span></button>
+    <div class="topbar-right"><span class="local-badge"><i></i> 100% LOCAL</span><button class="icon-button" (click)="toggleSound()" [attr.aria-label]="muted() ? 'Ativar áudio' : 'Silenciar áudio'">{{ muted() ? 'Som: desligado' : 'Som: ligado' }}</button></div>
+  </header>
+  <main>
+    @if (loading()) {
+      <section class="loading"><div class="spinner"></div><p>Preparando a arena…</p><small>Carregando os assets locais do jogo</small></section>
+    } @else if (error()) {
+      <section class="loading"><h1>Não foi possível abrir o jogo</h1><p role="alert">{{ error() }}</p><p>Recarregue a página ou confira a instalação no README.</p></section>
+    } @else {
+      @switch (screen()) {
+        @case ('menu') {
+          <section class="hero">
+            <div class="hero-copy"><p class="eyebrow">O SEU ARCADE. NO NAVEGADOR.</p><h1>Entre na<br>arena<span>.</span></h1><p class="hero-description">Uma arena aberta a novas criações.<br>Jogue o protótipo e ajude a construir os próximos lutadores.</p>
+              <div class="menu-actions"><button class="primary" (click)="chooseMode('single')"><span>Single Player<small>Você contra a máquina</small></span><span>↗</span></button><button class="secondary" (click)="chooseMode('local')"><span>Multiplayer Local<small>Dois jogadores, um teclado</small></span><span>→</span></button></div>
+              <div class="text-actions"><button (click)="screen.set('options')">Controles e opções</button><span>/</span><button (click)="screen.set('credits')">Créditos e licenças</button></div>
+            </div>
+            <div class="hero-art" aria-label="Goku e Vegeta, sprites do protótipo"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="hero-kanji" aria-hidden="true">闘</span><img class="hero-fighter hero-goku" [src]="portraits.goku" alt="Goku"><img class="hero-fighter hero-vegeta" [src]="portraits.vegeta" alt="Vegeta"><span class="versus">VS</span><span class="art-caption">OBSIDIAN RIFT <i>01 / 01</i></span></div>
+          </section>
+          <section class="roster-strip" aria-label="Lutadores disponíveis"><span class="eyebrow">NO RINGUE</span>@for (id of ['goku','vegeta','piccolo','frieza']; track id) {<span class="roster-name">{{ $any(names)[id] }}<i>DISPONÍVEL</i></span>}<span class="roster-count">04 <small>LUTADORES</small></span></section>
+          <p class="community-note">Novos personagens chegam por contribuição da comunidade e aprovação final do mantenedor.</p>
+        }
+        @case ('select') {
+          <section class="selection"><div class="section-heading"><div><p class="eyebrow">{{ mode() === 'single' ? 'SINGLE PLAYER' : 'MULTIPLAYER LOCAL' }}</p><h1>Escolha seu lutador<span>.</span></h1></div><button class="quiet" (click)="returnToMenu()">← Menu</button></div>
+          <div class="selection-layout"><div class="catalog"><div class="catalog-toolbar"><span>CATÁLOGO DE LUTADORES</span><div><button (click)="pageBy(-1)" aria-label="Página anterior">←</button><span>{{ page()+1 }} / {{ pages }}</span><button (click)="pageBy(1)" aria-label="Próxima página">→</button></div></div>
+            <div class="fighter-grid">@for (entry of entries; track entry.id) {
+              <button class="fighter-card" [class.locked]="!entry.available" [class.p1-selected]="selected()[0] === entry.fighter" [class.p2-selected]="selected()[1] === entry.fighter" [class.cursor-one]="cursor()[0] === page()*12+$index" [class.cursor-two]="mode()==='local' && cursor()[1] === page()*12+$index" (click)="choose(entry)" [attr.aria-label]="entry.name + (entry.available ? ', disponível' : ', em breve')">
+                <span class="card-number">{{ entry.order.toString().padStart(3,'0') }}</span>@if (portrait(entry)) {<img [src]="portrait(entry)" [alt]="entry.name">} @else {<span class="locked-symbol" aria-hidden="true">◇</span>}
+                <span class="card-name">{{ entry.name }}<small>{{ entry.available ? entry.form : 'EM BREVE' }}</small></span>
+              </button>
+            }</div><p class="catalog-hint">{{ data?.catalog?.length }} opções no catálogo · 4 jogáveis · Demais personagens em breve</p>
+          </div>
+          <aside class="match-card"><p class="eyebrow">SUA PARTIDA</p><div class="player-preview"><span class="player-tag">P1</span><strong>{{ fighterName(0) }}</strong>@if(selected()[0]) {<img [src]="portraits[selected()[0]!]" alt="Lutador P1">}</div><div class="match-vs">VS</div><div class="player-preview p2"><span class="player-tag">{{ mode()==='single' ? 'CPU' : 'P2' }}</span><strong>{{ fighterName(1) }}</strong>@if(selected()[1]) {<img [src]="portraits[selected()[1]!]" alt="Lutador P2">}</div><p class="match-rules">Obsidian Rift · 99 segundos<br>Melhor de três rounds</p><button class="primary" [disabled]="!selected()[0] || !selected()[1]" (click)="start()">Entrar na arena <span>→</span></button><button class="quiet" (click)="clearSelection()">Limpar seleção</button></aside></div>
+          <p class="notice" role="status">{{ notice() }}</p><p class="keyboard-tip">P1: setas + Z/Enter · P2: I/J/K/L + F · A/S e R/T trocam páginas · Esc volta</p>
+          </section>
+        }
+        @case ('battle') {
+          <section class="battle"><div class="section-heading"><div><p class="eyebrow">{{ mode()==='single' ? 'VOCÊ × CPU' : 'MULTIPLAYER LOCAL' }}</p><h1 class="battle-title">Obsidian Rift</h1></div><div class="battle-actions"><button class="quiet" (click)="togglePause()">{{ paused() ? 'Continuar' : 'Pausar' }}</button><button class="quiet" (click)="fullscreen()">Tela cheia</button><button class="quiet" (click)="returnToSelection()">Sair da luta</button></div></div>
+            <div class="game-shell"><canvas #arena tabindex="0" aria-label="Arena de luta. Use os controles do teclado indicados abaixo."></canvas></div>
+            <div class="battle-bottom"><span><i class="live-dot"></i> EXECUÇÃO LOCAL · 60 TICKS/S</span><button (click)="toggleControls()">{{ showControls() ? 'Ocultar controles' : 'Ver controles' }}</button></div>
+            @if(showControls()) {<div class="control-help">@for(side of [0,1];track side){<p><b>P{{ side+1 }}</b> Mover: {{ binding(side,'left') }} {{ binding(side,'right') }} · Pular: {{ binding(side,'up') }} · Agachar: {{ binding(side,'down') }} · Socos: {{ binding(side,'lightPunch') }}/{{ binding(side,'heavyPunch') }} · Chutes: {{ binding(side,'lightKick') }}/{{ binding(side,'heavyKick') }} · Ki: segure os dois chutes · Especial: ↓ ↘ → + soco forte ou {{ binding(side,'special') }}</p>}<p>Defesa: segure para trás. Inverta o comando do especial ao olhar para a esquerda. Esc pausa. Clique na arena para devolver o foco ao jogo.</p></div>}
+          </section>
+        }
+        @case ('options') {
+          <section class="options"><div class="section-heading"><div><p class="eyebrow">DO SEU JEITO</p><h1>Controles e opções<span>.</span></h1></div><button class="quiet" (click)="returnToMenu()">← Menu</button></div><p class="muted">Clique em uma tecla para remapear. As preferências ficam neste navegador e não alteram a configuração do jogo Ubuntu.</p><div class="options-toolbar"><button class="secondary" (click)="toggleSound()">{{ muted() ? 'Ativar áudio' : 'Silenciar áudio' }}</button><label><input type="checkbox" [checked]="debug()" (change)="debug.set(!debug())"> Mostrar caixas de colisão</label></div>
+          <div class="controls-grid">@for(side of [0,1];track side){<div class="controls-panel"><h2>Jogador {{ side+1 }}</h2>@for(action of actions;track action[0]){<div class="binding-row"><span>{{ action[1] }}</span><button (click)="remapping.set({side:side,action:action[0]})">{{ remapping()?.side===side && remapping()?.action===action[0] ? 'Pressione uma tecla…' : binding(side,action[0]) }}</button></div>}</div>}</div><p class="notice" role="status">{{ notice() }}</p><button class="quiet" (click)="resetKeys()">Restaurar controles web padrão</button><p class="control-help">Ki: segure os dois chutes. Especial: ↓, ↘, → + soco forte (custa 1.000 Ki). O atalho é opcional. Defesa: segure a direção contrária ao adversário. Esc pausa/cancela.</p></section>
+        }
+        @case ('credits') {
+          <section class="credits"><p class="eyebrow">CÓDIGO, ARTE E ORIGEM</p><h1>Créditos e licenças<span>.</span></h1><p>Open Source Battle Arena é um projeto aberto para personagens criados pela comunidade, com aprovação final do mantenedor. Esta versão nasceu do protótipo DBZ-MK. O combate web é um runtime TypeScript próprio; não executa o binário IKEMEN GO e ainda não tem paridade completa com ele.</p><p>Sprites e cenário originais foram exportados dos arquivos do projeto. Animações, caixas, parâmetros de golpes e áudio derivados de Kung Fu Man, © Elecbyte, mantêm a licença não comercial.</p><p>O código original do projeto é MIT. As dependências e seus assets mantêm suas próprias licenças. Não há licença oficial das franquias Dragon Ball ou Mortal Kombat registrada.</p><nav class="license-links"><a href="game/licenses/PROJECT-LICENSE.txt" target="_blank" rel="noopener">Licença do projeto ↗</a><a href="game/licenses/KFM-readme.txt" target="_blank" rel="noopener">Kung Fu Man / Elecbyte ↗</a><a href="game/licenses/IKEMEN-LICENSES.txt" target="_blank" rel="noopener">IKEMEN e dependências ↗</a><a href="game/licenses/ASSETS.md" target="_blank" rel="noopener">Origem dos assets ↗</a><a href="game/licenses/ART_PROVENANCE.md" target="_blank" rel="noopener">Proveniência da arte ↗</a></nav><button class="secondary" (click)="returnToMenu()">← Voltar ao menu</button></section>
+        }
+      }
+    }
+  </main>
+  <footer><span>OPEN SOURCE BATTLE ARENA <b>/</b> WEB EDITION</span><span>PROTÓTIPO NÃO COMERCIAL · <button (click)="screen()==='battle' ? returnToMenu() : screen.set('credits')">{{ screen()==='battle' ? 'VOLTAR AO MENU' : 'CRÉDITOS' }}</button></span></footer>
+</div>

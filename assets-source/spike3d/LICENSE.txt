@@ -1,0 +1,16 @@
+Original mannequin, rig, procedural walk and rendered PNG frames
+Created for this repository on 2026-10-17 by scripts/spike3d/render.py.
+No external meshes, textures, mocap, character designs or reference images.
+
+To the extent possible under law, the contributors dedicate these original
+assets to the public domain under CC0 1.0 Universal (CC0-1.0).
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Provided without warranty.
+
+This dedication applies only to assets-source/spike3d's original mannequin,
+rig, animation and renders. It does not relicense Blender, IKEMEN, Elecbyte
+KFM constants/common states, the stage, or existing Goku/Vegeta assets.
+Blender 3.6.23 is a separate GPL tool downloaded from download.blender.org;
+the executable is kept in /tmp and is not bundled in the project.
+The test character uses Elecbyte KFM constants and engine common states;
+their existing noncommercial license and notices continue to apply.

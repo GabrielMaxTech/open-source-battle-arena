@@ -1,0 +1,13 @@
+[Info]
+name = "CC0 3D Walk Spike"
+displayname = "3D WALK TEST"
+author = "DBZ-MK spike; original CC0 mannequin"
+mugenversion = 1.0
+localcoord = 320,240
+[Files]
+cmd = walk.cmd
+cns = constants.cns
+st = walk.cns
+stcommon = common1.cns
+sprite = fighter.sff
+anim = walk.air

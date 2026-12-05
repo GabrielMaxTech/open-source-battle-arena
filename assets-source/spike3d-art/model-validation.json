@@ -1,0 +1,172 @@
+{
+  "bones": 12,
+  "continuous_limbs": 4,
+  "weights_normalized": true,
+  "meshes": [
+    {
+      "name": "near thigh continuous skin",
+      "vertices": 204,
+      "mixed_weight_vertices": 60
+    },
+    {
+      "name": "near arm continuous skin",
+      "vertices": 204,
+      "mixed_weight_vertices": 60
+    },
+    {
+      "name": "far thigh continuous skin",
+      "vertices": 204,
+      "mixed_weight_vertices": 60
+    },
+    {
+      "name": "far arm continuous skin",
+      "vertices": 204,
+      "mixed_weight_vertices": 60
+    },
+    {
+      "name": "Sphere",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.001",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.002",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.003",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.004",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.005",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.006",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.007",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.008",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.009",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.010",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.011",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.012",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Cone",
+      "vertices": 7,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Cone.001",
+      "vertices": 7,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Cone.002",
+      "vertices": 7,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Cone.003",
+      "vertices": 7,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.013",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.014",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.015",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.016",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.017",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.018",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.019",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.020",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.021",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.022",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.023",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    },
+    {
+      "name": "Sphere.024",
+      "vertices": 86,
+      "mixed_weight_vertices": 0
+    }
+  ]
+}

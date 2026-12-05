@@ -1,0 +1,14 @@
+{
+  "blender": "3.6.23",
+  "seconds": 61.760003534000134,
+  "frames": 136,
+  "origin": [
+    160,
+    240
+  ],
+  "source": "scripts/spike3d/art_render.py",
+  "license": "CC0-1.0",
+  "rendered_this_run": 24,
+  "cached_this_run": 112,
+  "timing_note": "seconds covers the final resumed run only, not total rendering or authoring"
+}

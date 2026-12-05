@@ -1,0 +1,32 @@
+{
+  "name": "open-source-battle-arena",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "ng serve --host 127.0.0.1 --port 4280",
+    "build": "ng build",
+    "test": "node --import tsx ../tests/web/simulation.test.ts",
+    "export:assets": "python3 ../scripts/export_web_assets.py",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "@angular/common": "21.2.26",
+    "@angular/compiler": "21.2.26",
+    "@angular/core": "21.2.26",
+    "@angular/platform-browser": "21.2.26",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1"
+  },
+  "devDependencies": {
+    "@angular/build": "21.2.26",
+    "@angular/cli": "21.2.26",
+    "@angular/compiler-cli": "21.2.26",
+    "@playwright/test": "^1.65.2",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  },
+  "description": "Open source browser fighting arena with maintainer-approved community characters",
+  "engines": {
+    "node": "22.x"
+  }
+}

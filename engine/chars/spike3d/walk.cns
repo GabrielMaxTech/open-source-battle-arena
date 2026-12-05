@@ -1,0 +1,9 @@
+; Walk-only test; all other states come from engine common states.
+[Statedef 190]
+type = S
+ctrl = 0
+anim = 0
+[State 190, finish intro]
+type = ChangeState
+trigger1 = 1
+value = 0

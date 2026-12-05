@@ -1,0 +1,17 @@
+{
+  "blender": "3.6.23",
+  "seconds": 109.78075215101126,
+  "frames": 64,
+  "resolution": [
+    320,
+    320
+  ],
+  "camera": "orthographic side",
+  "pixels_per_metre": 50,
+  "origin": [
+    160,
+    240
+  ],
+  "license": "CC0-1.0",
+  "source": "scripts/spike3d/render.py"
+}

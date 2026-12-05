@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "event": "menu.move",
+      "file": "engine/data/system.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        100,
+        0
+      ],
+      "binding": "title_info.cursor.move.snd",
+      "status": "native",
+      "author": "SuperFromND",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "d2369050a1f55bf95c5691025597e2e5bfcc68c9e53d207ea582edc1dd9464e4",
+      "sample_sha256": "7b115bcfd16195cc508b926a2b24b795bb1e302d2d031a17630df823850f1f69",
+      "pcm": {
+        "channels": 2,
+        "bits": 24,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "menu.confirm",
+      "file": "engine/data/system.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        100,
+        1
+      ],
+      "binding": "title_info.cursor.done.snd",
+      "status": "native",
+      "author": "SuperFromND",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "d2369050a1f55bf95c5691025597e2e5bfcc68c9e53d207ea582edc1dd9464e4",
+      "sample_sha256": "ab090249dc1866520df0374295fdeda889891e294a01035723f424a1fafa075b",
+      "pcm": {
+        "channels": 2,
+        "bits": 24,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "menu.cancel",
+      "file": "engine/data/system.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        100,
+        2
+      ],
+      "binding": "title_info.cancel.snd",
+      "status": "native",
+      "author": "SuperFromND",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "d2369050a1f55bf95c5691025597e2e5bfcc68c9e53d207ea582edc1dd9464e4",
+      "sample_sha256": "acb304165769c81d1429a826b6a4caac000cdf79e954fe35fe936fc58a78ac71",
+      "pcm": {
+        "channels": 1,
+        "bits": 24,
+        "rate": 44100,
+        "format_tag": 65534
+      }
+    },
+    {
+      "event": "character.select",
+      "file": "engine/data/system.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        100,
+        1
+      ],
+      "binding": "arcade sound(done)",
+      "status": "native",
+      "author": "SuperFromND",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "d2369050a1f55bf95c5691025597e2e5bfcc68c9e53d207ea582edc1dd9464e4",
+      "sample_sha256": "ab090249dc1866520df0374295fdeda889891e294a01035723f424a1fafa075b",
+      "pcm": {
+        "channels": 2,
+        "bits": 24,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "screen.vs",
+      "file": null,
+      "format": null,
+      "volume": 100,
+      "slot": null,
+      "binding": "No dedicated sound in arcade versus()",
+      "status": "unmapped",
+      "author": "Elecbyte",
+      "license": "Elecbyte noncommercial; engine/chars/kfm/readme.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": null
+    },
+    {
+      "event": "round.start",
+      "file": "engine/data/fight.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        0,
+        1
+      ],
+      "binding": "round1.snd; numbered rounds 0,1..9",
+      "status": "native",
+      "author": "Miguel Young / bundled lifebar contributors",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "2221f119e23bd4d1ee0f2d2cf02da53e20fdafadf84c10b7d9838df3e4ab063c",
+      "sample_sha256": "b0efeda54dad21fcff2ae33f2a1b708293ec92f7c32ceb1a0022f8a7e4c7145c",
+      "pcm": {
+        "channels": 2,
+        "bits": 16,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "round.fight",
+      "file": "engine/data/fight.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        1,
+        0
+      ],
+      "binding": "fight.snd",
+      "status": "native",
+      "author": "Miguel Young / bundled lifebar contributors",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "2221f119e23bd4d1ee0f2d2cf02da53e20fdafadf84c10b7d9838df3e4ab063c",
+      "sample_sha256": "5a2208cb83062d5fef5940a78d53b746942979e0bf23bb249559cf27fa930dd9",
+      "pcm": {
+        "channels": 2,
+        "bits": 16,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "combat.punch",
+      "file": "engine/chars/goku/kfm.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        0,
+        0
+      ],
+      "binding": "CNS PlaySnd, light punch",
+      "status": "native",
+      "author": "Elecbyte",
+      "license": "Elecbyte noncommercial; engine/chars/kfm/readme.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "daae16a39cc22b5eaf7b40c09a20076ee2278c1fb34ab40af4caa3f3b4db669a",
+      "sample_sha256": "3e11daaab93049051cacad05bd9244021227b2664af9a83b3f213ae0835d2de5",
+      "pcm": {
+        "channels": 1,
+        "bits": 8,
+        "rate": 8000,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "combat.kick",
+      "file": "engine/chars/goku/kfm.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        0,
+        1
+      ],
+      "binding": "CNS PlaySnd, light kick",
+      "status": "native",
+      "author": "Elecbyte",
+      "license": "Elecbyte noncommercial; engine/chars/kfm/readme.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "daae16a39cc22b5eaf7b40c09a20076ee2278c1fb34ab40af4caa3f3b4db669a",
+      "sample_sha256": "24714273bd15fc411d0369477bcdd58c920f776021283f7fef7833fa6d203776",
+      "pcm": {
+        "channels": 1,
+        "bits": 8,
+        "rate": 8000,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "combat.impact",
+      "file": "engine/data/common.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        5,
+        0
+      ],
+      "binding": "CNS HitDef hitsound (common bank)",
+      "status": "native",
+      "author": "Elecbyte",
+      "license": "Elecbyte noncommercial; engine/chars/kfm/readme.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "f2fb74fe35eef606f2fcaadeb498956deda9be3b2e888c2c8f30a38732152efa",
+      "sample_sha256": "8587d460e8e7e2e89472c1970b0b1b207a42a70a31c23b386bc81294a2af99cb",
+      "pcm": {
+        "channels": 1,
+        "bits": 16,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "combat.guard",
+      "file": "engine/data/common.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        6,
+        0
+      ],
+      "binding": "CNS HitDef guardsound (common bank)",
+      "status": "native",
+      "author": "Elecbyte",
+      "license": "Elecbyte noncommercial; engine/chars/kfm/readme.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "f2fb74fe35eef606f2fcaadeb498956deda9be3b2e888c2c8f30a38732152efa",
+      "sample_sha256": "883e57cbd1b2588082a77eaab78393f505cfe033428eb09b77f8b48b049422b7",
+      "pcm": {
+        "channels": 1,
+        "bits": 16,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "ki.charge",
+      "file": null,
+      "format": null,
+      "volume": 100,
+      "slot": null,
+      "binding": "State 7000 has no PlaySnd",
+      "status": "unmapped",
+      "author": "Elecbyte",
+      "license": "Elecbyte noncommercial; engine/chars/kfm/readme.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": null
+    },
+    {
+      "event": "special.fire",
+      "file": null,
+      "format": null,
+      "volume": 100,
+      "slot": null,
+      "binding": "State 7100 has no PlaySnd",
+      "status": "unmapped",
+      "author": "Elecbyte",
+      "license": "Elecbyte noncommercial; engine/chars/kfm/readme.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": null
+    },
+    {
+      "event": "round.ko",
+      "file": "engine/data/fight.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        2,
+        0
+      ],
+      "binding": "KO.snd",
+      "status": "native",
+      "author": "Miguel Young / bundled lifebar contributors",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "2221f119e23bd4d1ee0f2d2cf02da53e20fdafadf84c10b7d9838df3e4ab063c",
+      "sample_sha256": "ca54bc704598f2841a1087f5fee81d085f9da480229e335223d42a8c3a6bd81c",
+      "pcm": {
+        "channels": 2,
+        "bits": 16,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "round.victory",
+      "file": "engine/data/fight.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        2,
+        3
+      ],
+      "binding": "p1/p2.win.snd",
+      "status": "native",
+      "author": "Miguel Young / bundled lifebar contributors",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "2221f119e23bd4d1ee0f2d2cf02da53e20fdafadf84c10b7d9838df3e4ab063c",
+      "sample_sha256": "3c716b93919a94ee8417faec07bae2cc1ca18692df8c2291dffa559de30d70de",
+      "pcm": {
+        "channels": 2,
+        "bits": 16,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    },
+    {
+      "event": "round.defeat",
+      "file": "engine/data/fight.snd",
+      "format": "snd/wav",
+      "volume": 100,
+      "slot": [
+        2,
+        4
+      ],
+      "binding": "ai.win.snd; arcade result has no dedicated sound",
+      "status": "native",
+      "author": "Miguel Young / bundled lifebar contributors",
+      "license": "CC BY 3.0; engine/LICENSES.txt",
+      "source": "IKEMEN GO distribution / existing project",
+      "sha256": "2221f119e23bd4d1ee0f2d2cf02da53e20fdafadf84c10b7d9838df3e4ab063c",
+      "sample_sha256": "97f882409c1c9660a2f34947d902bc56478f90e04aea0e6ec1a9c5ea34e952cd",
+      "pcm": {
+        "channels": 2,
+        "bits": 16,
+        "rate": 44100,
+        "format_tag": 1
+      }
+    }
+  ],
+  "notes": "Inventory only. Null events remain silent; external banks require explicit binding review. Existing native per-controller volumes are preserved."
+}

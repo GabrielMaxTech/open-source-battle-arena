@@ -1,0 +1,14 @@
+Original fighter, weighted skin, hair, clothing, rig, procedural idle/walk/punch
+and rendered PNGs created for this repository on 2026-10-17 by
+scripts/spike3d/art_render.py, reusing scripts/spike3d/render.py.
+No downloaded meshes, textures, mocap or reference images.
+
+To the extent possible under law, contributors dedicate these original assets
+to the public domain under CC0 1.0 Universal (CC0-1.0).
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Provided without warranty.
+
+Applies only to assets-source/spike3d-art original assets. Does not relicense
+Blender, IKEMEN, Elecbyte KFM constants/common states, stage or Goku/Vegeta.
+Existing noncommercial notices continue to apply to the isolated character.
+Blender is a separate GPL tool in /tmp, not bundled here.

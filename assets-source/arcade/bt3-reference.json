@@ -1,0 +1,769 @@
+[
+  {
+    "character": "Goku",
+    "version": "Early",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Goku",
+    "version": "Mid",
+    "forms": [
+      "Base",
+      "Super Saiyan"
+    ]
+  },
+  {
+    "character": "Goku",
+    "version": "End",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Saiyan 2",
+      "Super Saiyan 3"
+    ]
+  },
+  {
+    "character": "Goku",
+    "version": "GT",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Saiyan 3",
+      "Super Saiyan 4"
+    ]
+  },
+  {
+    "character": "Goku",
+    "version": "Kid",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Vegeta",
+    "version": "Scouter",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Vegeta",
+    "version": "Early",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Vegeta"
+    ]
+  },
+  {
+    "character": "Vegeta",
+    "version": "End",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Saiyan 2"
+    ]
+  },
+  {
+    "character": "Vegeta",
+    "version": "Majin",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Vegeta",
+    "version": "GT",
+    "forms": [
+      "Super Saiyan 4"
+    ]
+  },
+  {
+    "character": "Gohan",
+    "version": "Kid",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Gohan",
+    "version": "Teen",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Saiyan 2"
+    ]
+  },
+  {
+    "character": "Gohan",
+    "version": "Adult",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Saiyan 2",
+      "Great Saiyaman"
+    ]
+  },
+  {
+    "character": "Gohan",
+    "version": "Ultimate",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Gohan",
+    "version": "Future",
+    "forms": [
+      "Base",
+      "Super Saiyan"
+    ]
+  },
+  {
+    "character": "Trunks",
+    "version": "Sword",
+    "forms": [
+      "Base",
+      "Super Saiyan"
+    ]
+  },
+  {
+    "character": "Trunks",
+    "version": "Fighting",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Trunks"
+    ]
+  },
+  {
+    "character": "Trunks",
+    "version": "Kid",
+    "forms": [
+      "Base",
+      "Super Saiyan"
+    ]
+  },
+  {
+    "character": "Goten",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Super Saiyan"
+    ]
+  },
+  {
+    "character": "Gotenks",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Super Saiyan 3"
+    ]
+  },
+  {
+    "character": "Vegito",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Super Vegito"
+    ]
+  },
+  {
+    "character": "Gogeta",
+    "version": "Z",
+    "forms": [
+      "Super Gogeta"
+    ]
+  },
+  {
+    "character": "Gogeta",
+    "version": "GT",
+    "forms": [
+      "Super Saiyan 4"
+    ]
+  },
+  {
+    "character": "Piccolo",
+    "version": "Early",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Piccolo",
+    "version": "End",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Krillin",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Tien",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Yamcha",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Chiaotzu",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Master Roshi",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Max Power"
+    ]
+  },
+  {
+    "character": "Yajirobe",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Nail",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Supreme Kai",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Kibitokai"
+    ]
+  },
+  {
+    "character": "Videl",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Great Saiyaman 2"
+    ]
+  },
+  {
+    "character": "Hercule",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Uub",
+    "version": "GT",
+    "forms": [
+      "Base",
+      "Majuub"
+    ]
+  },
+  {
+    "character": "Pan",
+    "version": "GT",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Raditz",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Nappa",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Saibaman",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Captain Ginyu",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Recoome",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Burter",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Jeice",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Guldo",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Zarbon",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Post Transformation"
+    ]
+  },
+  {
+    "character": "Dodoria",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Frieza",
+    "version": "Z",
+    "forms": [
+      "First Form",
+      "Second Form",
+      "Third Form",
+      "Final Form",
+      "Full Power"
+    ]
+  },
+  {
+    "character": "Frieza",
+    "version": "Mecha",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Appule",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Cui",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Frieza Soldier",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "King Cold",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "King Vegeta",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Cell",
+    "version": "Standard",
+    "forms": [
+      "First Form",
+      "Second Form",
+      "Perfect Form",
+      "Perfect"
+    ]
+  },
+  {
+    "character": "Cell Jr",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Android 16",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Android 17",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Android 18",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Android 19",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Dr. Gero",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Majin Buu",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Majin Buu",
+    "version": "Pure Evil",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Super Buu",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Gotenks Absorbed",
+      "Gohan Absorbed"
+    ]
+  },
+  {
+    "character": "Kid Buu",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Babidi",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Spopovich",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Dabura",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Bardock",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Fasha",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Garlic Jr",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Super Garlic Jr"
+    ]
+  },
+  {
+    "character": "Dr. Wheelo",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Turles",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Great Ape"
+    ]
+  },
+  {
+    "character": "Slug",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Giant"
+    ]
+  },
+  {
+    "character": "Salza",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Cooler",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Final Form"
+    ]
+  },
+  {
+    "character": "Meta Cooler",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Android 13",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Fusion"
+    ]
+  },
+  {
+    "character": "Broly",
+    "version": "Z",
+    "forms": [
+      "Base",
+      "Super Saiyan",
+      "Legendary Super Saiyan"
+    ]
+  },
+  {
+    "character": "Zangya",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Bojack",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Full Power"
+    ]
+  },
+  {
+    "character": "Janemba",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Super Janemba"
+    ]
+  },
+  {
+    "character": "Pikkon",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Tapion",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Hirudegarn",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Baby Vegeta",
+    "version": "GT",
+    "forms": [
+      "Base",
+      "Super Baby 1",
+      "Super Baby 2",
+      "Great Ape Baby"
+    ]
+  },
+  {
+    "character": "Super 17",
+    "version": "GT",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Nuova Shenron",
+    "version": "GT",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Syn Shenron",
+    "version": "GT",
+    "forms": [
+      "Base",
+      "Omega Shenron"
+    ]
+  },
+  {
+    "character": "Demon King Piccolo",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Tambourine",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Pilaf Machine",
+    "version": "Standard",
+    "forms": [
+      "Base",
+      "Fusion"
+    ]
+  },
+  {
+    "character": "Devilman",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "General Blue",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "General Tao",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Cyborg Tao",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Chi Chi",
+    "version": "Kid",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Grandpa Gohan",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Nam",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Android 8",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  },
+  {
+    "character": "Arale",
+    "version": "Standard",
+    "forms": [
+      "Base"
+    ]
+  }
+]
